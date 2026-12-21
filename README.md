@@ -30,4 +30,4 @@ docker run -p 3000:3000 aporiax-pulse:local
 
 ## Deployment
 
-This repo ships its own ArgoCD App-of-Apps under `deploy/` (see `deploy/root/root-app.yaml`). The platform repo (`gitops-infra`) only registers an `AppProject` scoping this repo/namespace and a root `Application` pointing here — see ADR-0005 (product-unit repo boundary) and ADR-0007 (first product tenant onboarding) there.
+This repo ships plain Kubernetes workload manifests under `deploy/manifests/web/` ([`deploy/manifests/web/app.yaml`](deploy/manifests/web/app.yaml): `ServiceAccount`, `Deployment`, `Service`, and `Ingress` in the `product-pulse` namespace). The platform repo ([gitops-infra](https://github.com/yhsk9200/gitops-infra)) registers an `AppProject` scoping this repo/namespace and a flat leaf ArgoCD `Application` (`product-pulse-web`) that syncs `deploy/manifests/web` directly — see ADR-0005 (product-unit repo boundary) and ADR-0007 (first product tenant onboarding) there.
