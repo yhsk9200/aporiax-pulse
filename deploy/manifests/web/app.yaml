@@ -72,6 +72,7 @@ metadata:
   namespace: product-pulse
   annotations:
     traefik.ingress.kubernetes.io/router.entrypoints: websecure
+    traefik.ingress.kubernetes.io/router.middlewares: kube-system-no-crawl-headers@kubernetescrd,kube-system-bot-ratelimit@kubernetescrd
     cert-manager.io/cluster-issuer: letsencrypt-prod
 spec:
   ingressClassName: traefik
