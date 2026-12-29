@@ -2,7 +2,7 @@
 
 Live status dashboard for the [gitops-infra](https://github.com/yhsk9200/gitops-infra) k3s platform — this page is served by the cluster it reports on.
 
-Deployed at `https://pulse.aporiax.duckdns.org`.
+Deployed at `https://pulse.aporiax.dev`.
 
 ## What it shows
 

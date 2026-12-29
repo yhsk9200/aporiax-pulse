@@ -79,9 +79,9 @@ spec:
   tls:
     - secretName: product-pulse-web-tls
       hosts:
-        - pulse.aporiax.duckdns.org
+        - pulse.aporiax.dev
   rules:
-    - host: pulse.aporiax.duckdns.org
+    - host: pulse.aporiax.dev
       http:
         paths:
           - path: /
