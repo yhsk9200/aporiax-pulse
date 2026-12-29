@@ -7,7 +7,14 @@ export function CertPanel({ certs }: { certs: CertStatus[] }) {
       <ul className="divide-y divide-neutral-200 dark:divide-neutral-800">
         {certs.map((cert) => (
           <li key={cert.domain} className="flex items-center justify-between py-2 text-sm">
-            <span>{cert.domain}</span>
+            <a
+              href={`https://${cert.domain}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline"
+            >
+              {cert.domain}
+            </a>
             {cert.error ? (
               <span className="text-red-500">{cert.error}</span>
             ) : (
