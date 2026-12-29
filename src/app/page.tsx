@@ -11,7 +11,13 @@ import { AlertChip } from "@/components/AlertChip";
 
 export const revalidate = 60;
 
-const MONITORED_DOMAINS = ["grafana.aporiax.dev", "auth.aporiax.dev", "pulse.aporiax.dev"];
+const MONITORED_DOMAINS = [
+  "grafana.aporiax.dev",
+  "auth.aporiax.dev",
+  "pulse.aporiax.dev",
+  "profile.aporiax.dev",
+  "triage.aporiax.dev",
+];
 
 export default async function HomePage() {
   const [apps, metrics, certs, deployEvents, alerts] = await Promise.all([
